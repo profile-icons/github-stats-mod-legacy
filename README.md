@@ -2,13 +2,17 @@
 
 [![Generate Git Stats Images](https://github.com/R055A/GitStats/actions/workflows/non_auto_generate_stat_images.yml/badge.svg)](https://github.com/R055A/GitStats) [![Auto Update Stats Images](https://github.com/R055A/GitStats/actions/workflows/auto_update_stat_images.yml/badge.svg)](https://github.com/R055A/GitStats)
 
-Generate regularly updated visualizations of personalized GitHub statistics. Filter by owner/organisation, repository, type, language, and more. Secure and private [GraphQL](https://docs.github.com/en/graphql) and [REST](https://docs.github.com/en/rest) API-fetching using [Actions](https://docs.github.com/en/actions) and [Secrets](https://docs.github.com/en/actions/security-guides/encrypted-secrets). Create a template [(top-right green button)](https://github.com/new?template_name=GitStats&template_owner=R055A) and follow instructions below for authorizing API-fetched user statistics.
+Generate regularly updated visualizations of personalized GitHub statistics. Filter by owner/organisation, repository, type, language, and more.
 
-> A modification of [`jstrieb/github-stats`](https://github.com/jstrieb/github-stats) visualizations
+> A modification of [`jstrieb/github-stats`](https://github.com/jstrieb/github-stats). Replaced by [profile-icons/git-stats](https://github.com/profile-icons/git-stats-new) and [profile-icons/readme-repo-pins](https://github.com/profile-icons/git-stats-old/blob/3fcfdbb298b44cf60abad791cd6aade0146f055b/.github/workflows/auto_update_stat_images.yml#L85).
 
 [![GitStats Overview](https://raw.githubusercontent.com/R055A/GitStats/refs/heads/actions_branch/generated_images/overview.svg)![GitStats Languages](https://raw.githubusercontent.com/R055A/GitStats/refs/heads/actions_branch/generated_images/languages.svg)](https://github.com/R055A/GitStats)
 
-## Description of Statistical Terminology
+# Terminology
+
+<details>
+<summary>Click drop-down to view stats terminology
+</summary>
 
 | GitHub Statistics Term         | Description                                                                                                    |
 |--------------------------------|----------------------------------------------------------------------------------------------------------------|
@@ -23,6 +27,7 @@ Generate regularly updated visualizations of personalized GitHub statistics. Fil
 | # [+#] Implemented Languages*  | Listed [and hidden] percentages of implemented languages relative to sizes of files contributed to             |
 
 > \* Customisable as instructed in the :closed_lock_with_key: Options section below
+</details>
 
 # :rocket: Instructions
 
@@ -319,8 +324,6 @@ Generate regularly updated visualizations of personalized GitHub statistics. Fil
 
 # 🤗 Support the Project :green_heart:
 
-There are a few things you can do to support the project (and that it is extended from):
+There are a few things you can do to support the project this modification is generated from:
 
-- ✨ Star this repository (and/or 🌠 star [`jstrieb/github-stats`](https://github.com/jstrieb/github-stats) and 🔭 follow [`jstrieb`](https://github.com/jstrieb) for more)
-- :memo: Report any bugs :bug:, glitches, or errors that you find :monocle_face:
-- :money_with_wings: Spare a donation to a worthy cause 🥹
+- ✨ Star [`jstrieb/github-stats`](https://github.com/jstrieb/github-stats) and follow [`jstrieb`](https://github.com/jstrieb) for more
