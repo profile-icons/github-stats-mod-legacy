@@ -2,7 +2,7 @@
 
 [![Generate Git Stats Images](https://github.com/R055A/GitStats/actions/workflows/non_auto_generate_stat_images.yml/badge.svg)](https://github.com/R055A/GitStats) [![Auto Update Stats Images](https://github.com/R055A/GitStats/actions/workflows/auto_update_stat_images.yml/badge.svg)](https://github.com/R055A/GitStats)
 
-Generate regularly updated visualizations of personalized GitHub statistics. Filter by owner/organisation, repository, type, language, and more.
+Generate regularly updated visualizations of personalized GitHub statistics. Filter by owner/org, repo, type, lang, etc.
 
 > A modification of [`jstrieb/github-stats`](https://github.com/jstrieb/github-stats). Replaced by [profile-icons/git-stats](https://github.com/profile-icons/git-stats-new) and [profile-icons/readme-repo-pins](https://github.com/profile-icons/git-stats-old/blob/3fcfdbb298b44cf60abad791cd6aade0146f055b/.github/workflows/auto_update_stat_images.yml#L85).
 
